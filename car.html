@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Title</title>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Bootstrap CSS -->
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+      footer {
+      text-align: center;
+      padding: 15px 0;
+      margin-top: 40px;
+      background-color: #e8ac3d;
+    }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-sm navbar-light" style="background-color: #e8ac3d;">
+    <a class="navbar-brand" href="index.html">OsRentals.com
+        <div class="brand-tagline">Your destination, your way</div>
+    </a>
+    <button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavId"
+        aria-controls="collapsibleNavId" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="collapsibleNavId">
+        <ul class="navbar-nav ms-auto mt-2 mt-lg-0">
+            
+            <li class="nav-item">
+                <a class="nav-link" href="contactus.html">Contact Us</a>
+            </li>
+            
+        </ul>
+    </div>
+</nav>
+<div class="container my-5 text-center" id="carFeatureTab">
+  <h3 class="mb-4">With our Cars You Get...</h3>
+  <div class="row">
+    <div class="col-md-4 mb-3">
+      <div class="p-4 border rounded h-100 feature-box" >
+        <h5>Up to 5 Person Space</h5>
+        <p class="mb-0">Spacious interiors for family and friends</p>
+      </div>
+    </div>
+    <div class="col-md-4 mb-3">
+      <div class="p-4 border rounded h-100 feature-box">
+        <h5>Comfortability</h5>
+        <p class="mb-0">Enjoy a smooth and relaxing ride</p>
+      </div>
+    </div>
+    <div class="col-md-4 mb-3">
+      <div class="p-4 border rounded h-100 feature-box">
+        <h5>Medium Luggage Space</h5>
+        <p class="mb-0">Plenty of space for your essentials </p>
+      </div>
+    </div>
+  </div>
+</div>
+    <div class="container mt-4 text-end">
+      <button class="btn btn-outline-dark" id="filterBtn">
+        <i class="bi bi-funnel"></i> Filter
+      </button>
+    </div>
+
+    <!-- Cars Grid -->
+    <div class="container my-4">
+      <div class="row" id="carGrid">
+        
+        <div class="col-md-4 mb-4">
+          <div class="card car-card"
+             data-ac="true" 
+             data-pets="false"
+             data-price="8500">           
+            <img src="images/bmw320.jpg" class="card-img-top car-img" alt="Car 1" data-bs-toggle="modal" data-bs-target="#bookingModal">
+            <div class="card-body text-center">
+              <h5 class="card-title">BMW 320d M Sport</h5>
+              <p class="card-text">Year:2012<br>Price per Day:- LKR.8500</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+          <div class="card car-card"
+            data-ac="true" 
+            data-pets="false"
+            data-price="8500">
+            <img src="images/audia5.jpg" class="card-img-top car-img" alt="Car 1" data-bs-toggle="modal" data-bs-target="#bookingModal">
+            <div class="card-body text-center">
+              <h5 class="card-title ">Audi A5</h5>
+              <p class="card-text ">Year:2010<br>Price per Day:- LKR.8500</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+          <div class="card car-card"
+             data-ac="true" 
+            data-pets="false"
+            data-price="7500">
+            <img src="images/benz.jpg" class="card-img-top car-img" alt="Car 1" data-bs-toggle="modal" data-bs-target="#bookingModal">
+            <div class="card-body text-center">
+              <h5 class="card-title">MercedesBenz CL500</h5>
+              <p class="card-text">Year:2013<br>Price per Day:- LKR.7500</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+          <div class="card car-card"
+            data-ac="true" 
+             data-pets="false"
+             data-price="8000">
+            <img src="images/lexus.jpg" class="card-img-top car-img" alt="Car 1" data-bs-toggle="modal" data-bs-target="#bookingModal">
+            <div class="card-body text-center">
+              <h5 class="card-title">Lexus ES300h</h5>
+              <p class="card-text">Year:2022<br>Price per Day:- LKR.8000</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+          <div class="card car-card"
+            data-ac="true" 
+            data-pets="true"
+            data-price="6500">
+            <img src="images/camry.jpg" class="card-img-top car-img" alt="Car 1" data-bs-toggle="modal" data-bs-target="#bookingModal">
+            <div class="card-body text-center">
+              <h5 class="card-title">Toyota Camry</h5>
+              <p class="card-text">Year:2017<br>Price per Day:- LKR.6500</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+          <div class="card car-card"
+            data-ac="true" 
+            data-pets="true"
+            data-price="6000">
+            <img src="images/civic.jpg" class="card-img-top car-img" alt="Car 1" data-bs-toggle="modal" data-bs-target="#bookingModal">
+            <div class="card-body text-center">
+              <h5 class="card-title">Honda Civic</h5>
+              <p class="card-text">Year:2021<br>Price per Day:- LKR.6000</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+          <div class="card car-card"
+            data-ac="true" 
+            data-pets="true"
+            data-price="5000">
+            <img src="images/corolla.jpg" class="card-img-top car-img" alt="Car 1" data-bs-toggle="modal" data-bs-target="#bookingModal">
+            <div class="card-body text-center">
+              <h5 class="card-title">Toyota Corolla</h5>
+              <p class="card-text">Year:2023<br>Price per Day:- LKR.5000</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+          <div class="card car-card"
+            data-ac="true" 
+            data-pets="true"
+            data-price="5000">
+            <img src="images/aqua.jpg" class="card-img-top car-img" alt="Car 1" data-bs-toggle="modal" data-bs-target="#bookingModal">
+            <div class="card-body text-center">
+              <h5 class="card-title">Toyota Aqua</h5>
+              <p class="card-text">Year:2009<br>Price per Day:- LKR.5000</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+          <div class="card car-card"
+            data-ac="true" 
+            data-pets="true"
+            data-price="4500">
+            <img src="images/fit.jpg" class="card-img-top car-img" alt="Car 1" data-bs-toggle="modal" data-bs-target="#bookingModal">
+            <div class="card-body text-center">
+              <h5 class="card-title">Honda Fit</h5>
+              <p class="card-text">Year:2015<br>Price per Day:- LKR.4500</p>
+            </div>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+
+    <!-- Booking Modal -->
+    <div class="modal fade" id="bookingModal" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content p-3">
+          <div class="modal-header">
+            <h5 class="modal-title">Book Your Car</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+          </div>
+          <div class="modal-body">
+            <div class="form-group mb-3">
+              <label for="userName">Name</label>
+              <input type="text" class="form-control" id="userName" placeholder="Enter your name">
+            </div>
+            <div class="form-group mb-3">
+              <label for="userEmail">Email</label>
+              <input type="email" class="form-control" id="userEmail" placeholder="Enter your email">
+            </div>
+            <div class="form-group mb-3">
+              <label for="userPhone">Phone Number</label>
+              <input type="tel" class="form-control" id="userPhone" placeholder="Enter your phone number">
+            </div>
+            <button id="confirmBookingBtn" class="btn btn-warning w-100">Confirm Booking</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Booking Success Modal -->
+    <div class="modal fade" id="successModal" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content text-center p-4">
+          <h5>Booking Successful!</h5>
+          <p class="mt-2">You will receive pickup details via Email or SMS.</p>
+          <p>Thank you for choosing OsRentals.com!</p>
+          <button type="button" class="closebtn btn-secondary mt-3" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Filter Modal -->
+    <div class="modal fade" id="filterModal" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content p-3">
+          <div class="modal-header">
+            <h5 class="modal-title">Filter Options</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+          </div>
+          <div class="modal-body">
+            <form id="filterForm">
+              <div class="form-check">
+                <input class="form-check-input" type="checkbox" id="acFilter">
+                <label class="form-check-label" for="acFilter">AC</label>
+              </div>
+              <div class="form-check">
+                <input class="form-check-input" type="checkbox" id="petsFilter">
+                <label class="form-check-label" for="petsFilter">Pets Allowed</label>
+              </div>
+              <button type="submit" id="setFilterBtn" class="btn btn-warning w-100 mt-3">Set Filter</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+    <footer>
+    <p>All copyrights reserved by OsRentals © 2025</p>
+  </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="script.js"></script>
+</body>
+</html>
